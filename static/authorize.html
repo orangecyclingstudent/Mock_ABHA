@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mock ABHA Login</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="login-container">
+        <div class="header">
+            <img src="https://abdm.gov.in/assets/images/abdm_logo.svg" alt="ABDM Logo" class="logo">
+            <h2>Sign in to your account</h2>
+            <p>using your ABHA ID</p>
+        </div>
+        <form id="login-form">
+            <div class="input-group">
+                <label for="user-name">Your Name</label>
+                <input type="text" id="user-name" name="name" placeholder="e.g., Dr. Ayush Sharma" required>
+            </div>
+            <div class="input-group">
+                <label for="abha-id">ABHA ID</label>
+                <input type="text" id="abha-id" name="abha_id" placeholder="your-abha-id@abdm" required>
+            </div>
+            <input type="hidden" id="client_id" name="client_id">
+            <input type="hidden" id="redirect_uri" name="redirect_uri">
+            <input type="hidden" id="state" name="state">
+            <input type="hidden" id="scope" name="scope">
+            
+            <button type="submit">Sign In</button>
+        </form>
+    </div>
+    <script src="/static/main.js"></script>
+</body>
+</html>
